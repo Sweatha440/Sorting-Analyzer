@@ -1,0 +1,67 @@
+Sorting Analyzer
+
+Project Description
+
+Sorting Analyzer is a simple Data Structures project.
+It compares different sorting algorithms based on time taken and number of comparisons.
+
+Algorithms Used
+
+- Bubble Sort
+- Selection Sort
+- Insertion Sort
+
+ Objective
+
+- To understand how sorting algorithms work
+- To compare their performance
+- To analyze which algorithm is faster
+
+Technologies Used
+
+- Python
+- Basic programming concepts
+
+How It Works
+
+1. A list of numbers is taken as input
+2. Each sorting algorithm is applied
+3. Time taken is calculated
+4. Number of comparisons is counted
+5. Results are displayed
+
+ Sample Output
+
+Algorithm        Time(sec)    Comparisons
+
+Bubble Sort      0.00001      10
+Selection Sort   0.00001      10
+Insertion Sort   0.00001      7
+
+ Project Structure
+
+sorting-analyzer/
+│── sorting_analyzer.py
+│── README.md
+
+
+How to Run
+
+1. Install Python
+2. Download the project
+3. Open terminal
+4. Run the file:
+
+python sorting_analyzer.py
+
+ Advantages
+
+- Easy to understand
+- Beginner friendly
+- Useful for learning Data Structures
+
+ Future Improvements
+
+- Add more algorithms (Merge Sort, Quick Sort)
+- Add graph visualization
+- Take user input
